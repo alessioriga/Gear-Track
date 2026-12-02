@@ -64,7 +64,7 @@ const equipment = await dataService.getEquipment();
 
 **Core:**
 
-* **`GT-101` (Low)**: **Checkout Form Modal
+* **`GT-101` (Low):** Checkout Form Modal
 * **`GT-102` (Low):** Equipment Category Filtering
 * **`GT-103` (Medium):** DOM-based XSS Mitigation
 * **`GT-104` (Medium):** Return Gear / Check-In Flow
